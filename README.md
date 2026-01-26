@@ -1,5 +1,7 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=wave&color=0a0f24&height=200&section=header&text=Akanksh%20Rakesh&fontSize=50&fontColor=4db5ff">
+  <a href="https://akanksh-rakesh.vercel.app/">
+    <img src="https://capsule-render.vercel.app/api?type=wave&color=0a0f24&height=200&section=header&text=Akanksh%20Rakesh&fontSize=50&fontColor=4db5ff">
+  </a>
 </div>
 
 
@@ -80,7 +82,7 @@ I am an overzealous developer passionate about problem-solving and crafting inno
 ![Jenkins](https://img.shields.io/badge/jenkins-%23D24939.svg?style=for-the-badge&logo=jenkins&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
 
- ### **Thank you for dropping by! Click the Fragment closing tag for my resume!**
+ ### **Thank you for dropping by!**
 <div>
   <p align="center">
     <a href="https://drive.google.com/file/d/1zhIewiWQ6RNI7qSixGlqLy-IYeLbeF9A/view" target="_blank">
