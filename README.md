@@ -80,9 +80,11 @@ I am an overzealous developer passionate about problem-solving and crafting inno
 ![Jenkins](https://img.shields.io/badge/jenkins-%23D24939.svg?style=for-the-badge&logo=jenkins&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
 
- ### **Thank you for dropping by!**
+ ### **Thank you for dropping by! Click the Fragment closing tag for my resume!**
 <div>
   <p align="center">
-    <img src='https://user-images.githubusercontent.com/74038190/206662607-d9e7591e-bbf9-42f9-9386-29efc927bc16.gif' width="120">
+    <a href="https://drive.google.com/file/d/1zhIewiWQ6RNI7qSixGlqLy-IYeLbeF9A/view" target="_blank">
+      <img src='https://user-images.githubusercontent.com/74038190/206662607-d9e7591e-bbf9-42f9-9386-29efc927bc16.gif' width="120">
+    </a>
   </p>
 </div>
